@@ -1,23 +1,38 @@
 # TaskbarTokens
 
-Windows taskbar/tray indicator for AI coding quotas inspired by CodexBar.
+Windows tray companion that shows live AI quota usage, inspired by CodexBar.
 
-## Goals
-- Tiny tray icon with session + weekly usage bars.
-- Compact panel UI with reset timers.
-- Phase 1 providers: Codex, Gemini, OpenCode.
+## Why it exists
+- See usage at a glance without opening dashboards.
+- Session + weekly bars in the tray, quick panel for details.
+- Local-first: prefer CLI data; web/cookie access is optional and opt-in.
 
-## Requirements
-- Node.js 18+ (for Electron tooling)
-- Provider CLIs installed if you want CLI polling
+## Phase 1 scope
+- Providers: Codex, Gemini, OpenCode.
+- Windows tray only (no taskbar window), compact popover panel.
+- WSL-first polling with Windows fallback.
 
-## Dev (planned)
-- `npm install`
-- `npm run dev`
+## Quick start (dev)
+1. Install Node.js 18+.
+2. `npm install`
+3. `npm run dev`
 
 ## Config
-`config/settings.json` controls providers and polling intervals.
+Edit `config/settings.json`:
+- Enable/disable providers.
+- Set refresh interval.
+- Choose WSL or Windows CLI per provider.
 
-## Notes
-- Cookie access is opt-in and will be handled via optional scripts.
+## Security & privacy
+- No passwords stored.
+- Optional cookies are opt-in only.
 - Tokens should be stored in Windows Credential Manager.
+
+## Roadmap
+- Real parsers for Codex/Gemini/OpenCode outputs.
+- Dual-bar tray icon with error/stale badges.
+- CodexBar-style panel UI.
+- Auto-start option (user-configurable).
+
+## Status
+Early scaffold. Expect breaking changes.
