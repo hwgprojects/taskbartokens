@@ -1,0 +1,8 @@
+{
+  "refreshIntervalMinutes": 5,
+  "providers": {
+    "codex": { "enabled": true, "source": "cli", "preferWsl": false },
+    "gemini": { "enabled": true, "source": "cli", "preferWsl": false },
+    "opencode": { "enabled": false, "source": "cli", "preferWsl": false }
+  }
+}
