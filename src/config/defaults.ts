@@ -1,4 +1,4 @@
-export type ProviderId = "codex" | "gemini" | "opencode";
+export type ProviderId = "codex" | "gemini" | "opencode" | "copilot";
 
 export interface ProviderConfig {
   enabled: boolean;
@@ -16,6 +16,7 @@ export const defaultSettings: Settings = {
   providers: {
     codex: { enabled: true, source: "cli", preferWsl: false },
     gemini: { enabled: true, source: "cli", preferWsl: false },
-    opencode: { enabled: true, source: "cli", preferWsl: false }
+    opencode: { enabled: true, source: "cli", preferWsl: false },
+    copilot: { enabled: true, source: "cli", preferWsl: false }
   }
 };

@@ -29,7 +29,7 @@ export type ProviderStatus =
   | "auth_required";
 
 export interface ProviderQuotaSnapshot {
-  providerId: "codex" | "gemini" | "opencode";
+  providerId: "codex" | "gemini" | "opencode" | "copilot";
   accountLabel?: string;
   windows: QuotaWindow[];
   creditsRemaining?: number | null;

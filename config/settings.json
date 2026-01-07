@@ -1,8 +1,9 @@
 {
   "refreshIntervalMinutes": 5,
   "providers": {
-    "codex": { "enabled": true, "source": "cli", "preferWsl": false },
-    "gemini": { "enabled": true, "source": "cli", "preferWsl": false },
-    "opencode": { "enabled": false, "source": "cli", "preferWsl": false }
+    "codex": { "enabled": true, "source": "cli", "preferWsl": true },
+    "gemini": { "enabled": true, "source": "cli", "preferWsl": true },
+    "opencode": { "enabled": true, "source": "cli", "preferWsl": true },
+    "copilot": { "enabled": true, "source": "cli", "preferWsl": false }
   }
 }
